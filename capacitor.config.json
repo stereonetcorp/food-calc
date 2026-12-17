@@ -1,0 +1,7 @@
+{
+  "appId": "ru.eda.calculator",
+  "appName": "Еда-Калькулятор",
+  "webDir": "www",
+  "server": { "androidScheme": "https" },
+  "android": { "allowMixedContent": false }
+}
