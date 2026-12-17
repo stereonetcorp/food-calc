@@ -1,0 +1,19 @@
+{
+  "name": "eda-calculator",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Калькулятор питания: БЖУ, бюджет, списки покупок, рецепты, календарь",
+  "scripts": {
+    "www": "node scripts/prepare-www.mjs",
+    "add": "npm run www && cap add android",
+    "sync": "npm run www && cap sync android",
+    "apk": "npm run sync && cd android && ./gradlew assembleDebug"
+  },
+  "dependencies": {
+    "@capacitor/android": "^6.2.0",
+    "@capacitor/core": "^6.2.0"
+  },
+  "devDependencies": {
+    "@capacitor/cli": "^6.2.0"
+  }
+}
